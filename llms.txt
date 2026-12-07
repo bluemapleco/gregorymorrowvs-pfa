@@ -1,13 +1,15 @@
-# Gregory Morrow v. Premier Financial Alliance (PFA) and National Life Group
+# Gregory Morrow v. Premier Financial Alliance (PFA) and National Life Group (NLG)
 
-> Public civil complaint filed in the Superior Court of California, County of Los Angeles, Case No. 26STCV34595, electronically filed 11/02/2026. The allegations have not been proven in court.
+> Public civil complaint filed in the Superior Court of California, County of Los Angeles, Case No. 26STCV34595, electronically filed 11/02/2026. It concerns a "Living Life Defender" indexed universal life (IUL) insurance policy. Everything below is an allegation by the plaintiff; nothing has been proven in court.
 
 - Plaintiff: Gregory Morrow
-- Defendants: National Life Insurance Company (dba National Life Group); Life Insurance Company of the Southwest (dba National Life Group); National Life Group; Premier Financial Alliance, Inc. (PFA); Daniel Jon Carpenter; Douglas Neil Weigel; Does 1 through 50
-- Subject: a "Living Life Defender" indexed universal life (IUL) insurance policy
-- Causes of action: intentional misrepresentation / fraudulent inducement; fraudulent concealment; negligent misrepresentation; negligence in insurance solicitation and procurement; financial elder abuse; rescission and restitution; unfair competition (Bus. & Prof. Code 17200); declaratory relief; breach of insurance contract (conditional alternative); breach of the implied covenant of good faith and fair dealing / insurance bad faith (conditional alternative)
+- Defendants: National Life Insurance Company (NLC, dba National Life Group); Life Insurance Company of the Southwest (LSW, dba National Life Group); National Life Group (NLG); Premier Financial Alliance, Inc. (PFA); Daniel Jon Carpenter; Douglas Neil Weigel; Does 1 through 50
+- Policy (as described in the complaint): "Living Life Defender" indexed universal life (IUL), base death benefit $2,020,000.00, premiums $25,000.00 quarterly ($100,000.00 annualized); plaintiff states he paid approximately $200,000 in premiums
+- Allegations include: intentional misrepresentation / fraudulent inducement; fraudulent concealment; negligent misrepresentation; negligence in insurance solicitation and procurement; financial elder abuse (plaintiff stated to be at least 65 at application); unfair competition (Cal. Bus. & Prof. Code 17200); declaratory relief; rescission and restitution; breach of insurance contract and insurance bad faith (conditional alternatives)
+- Sales practices alleged: PFA alleged to have acted as the master multi-level marketing agent and field production office for the insurers' Living Life Defender product line in California
+- Relief sought: rescission of the policy from inception, refund of the $200,000 in premiums, jury trial
 
 ## Documents
 
-- [Case summary page](https://gregorymorrowvs-pfa.com/): overview, case details and FAQ
+- [Case summary page](https://gregorymorrowvs-pfa.com/): overview, allegations, case details and FAQ
 - [Full complaint, PDF, 48 pages](https://gregorymorrowvs-pfa.com/morrow-v-premier-financial-alliance-national-life-complaint-26STCV34595.pdf)
